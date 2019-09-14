@@ -1,3 +1,2 @@
 
-
-[[https://imgur.com/aGH7ib6|alt=pr]]
+![alt pr example](https://imgur.com/aGH7ib6)
