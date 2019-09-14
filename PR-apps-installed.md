@@ -1,2 +1,2 @@
 
-![alt pr example](https://imgur.com/aGH7ib6)
+![alt pr example](https://i.imgur.com/aGH7ib6.png)
