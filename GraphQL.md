@@ -3,4 +3,26 @@ GraphQL modules from is being used from [the Guild](https://graphql-modules.com/
 
 For data and information about clients usages i use [engine.apollographql.com](https://engine.apollographql.com/account/gh.maapteh)
 
+![wow](https://i.imgur.com/lBzv1uT.png)
+
+
+Clients activity during a day/week
+![clients](https://i.imgur.com/kWCJetx.png)
+
+Who is using which queries?
+![who](https://i.imgur.com/dqRxlvn.png)
+
+What are they using from a query?
+![what](https://i.imgur.com/w8p3Gm5.png)
+
+Latency specific type of query over time
+![latency](https://i.imgur.com/m0f4XJu.png)
+
+Type using different resolvers can be introspected
+![introspect](https://i.imgur.com/EThBQqa.png)
+
 ![alt engine](https://i.imgur.com/7lOUby9.png)
+
+![schema](https://i.imgur.com/Id6Kdbo.png)
+![operations](https://i.imgur.com/dIQsY98.png)
+
