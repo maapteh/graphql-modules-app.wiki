@@ -24,6 +24,7 @@ Last day overview
 Check current schema and pre-live schema's against live ones
 ![schema](https://i.imgur.com/Id6Kdbo.png)
 
-See actuall operations being requested
+See actual operations being requested
+
 ![operations](https://i.imgur.com/dIQsY98.png)
 
