@@ -1,10 +1,7 @@
 
-GraphQL modules from is being used from [the Guild](https://graphql-modules.com/)
-
-For data and information about clients usages i use [engine.apollographql.com](https://engine.apollographql.com/account/gh.maapteh)
+GraphQL modules is being used from [the Guild](https://graphql-modules.com/). For data and information about clients usages I use [engine.apollographql.com](https://engine.apollographql.com/account/gh.maapteh)
 
 ![wow](https://i.imgur.com/lBzv1uT.png)
-
 
 Clients activity during a day/week
 ![clients](https://i.imgur.com/kWCJetx.png)
@@ -18,7 +15,7 @@ What are they using from a query?
 Latency specific type of query over time
 ![latency](https://i.imgur.com/m0f4XJu.png)
 
-Type using different resolvers can be introspected
+A Type using different resolvers internally can be introspected. Also it will show what parts come from cache or not.
 ![introspect](https://i.imgur.com/EThBQqa.png)
 
 ![alt engine](https://i.imgur.com/7lOUby9.png)
