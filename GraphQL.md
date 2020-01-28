@@ -18,8 +18,12 @@ Latency specific type of query over time
 A Type using different resolvers internally can be introspected. Also it will show what parts come from cache or not.
 ![introspect](https://i.imgur.com/EThBQqa.png)
 
+Last day overview
 ![alt engine](https://i.imgur.com/7lOUby9.png)
 
+Check current schema and pre-live schema's against live ones
 ![schema](https://i.imgur.com/Id6Kdbo.png)
+
+See actuall operations being requested
 ![operations](https://i.imgur.com/dIQsY98.png)
 
